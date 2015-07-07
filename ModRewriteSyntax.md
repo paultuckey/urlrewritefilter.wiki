@@ -21,4 +21,4 @@ Example
 
 
 See documentation
-http://cdn.rawgit.com/paultuckey/urlrewritefilter/master/src/doc/manual/3.2/index.html#mod_rewrite_conf
+http://cdn.rawgit.com/paultuckey/urlrewritefilter/master/src/doc/manual/4.0/index.html#mod_rewrite_conf
