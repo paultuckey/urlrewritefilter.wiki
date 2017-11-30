@@ -29,6 +29,9 @@ mvn integration-test -Dcargo.maven.containerId=jboss71x -Dcargo.maven.containerU
 
 ```
 
+You can get more urls and container id's here:
+https://github.com/codehaus-cargo/cargo/blob/master/core/samples/pom.xml
+
 
 ## Update documentation and version number ##
 
