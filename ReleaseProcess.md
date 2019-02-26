@@ -4,10 +4,10 @@
 ## Test in container ##
 
 ```
-cd container-test
+cd ~/co/urlrewritefilter/container-test
 mvn clean verify
 
-mvn integration-test -Dcargo.maven.containerId=tomcat7x    -Dcargo.maven.containerUrl=http://repo1.maven.org/maven2/org/apache/tomcat/tomcat/7.0.82/tomcat-7.0.82.zip
+mvn integration-test -Dcargo.servlet.port=9000 -Dcargo.maven.containerId=tomcat7x    -Dcargo.maven.containerUrl=http://repo1.maven.org/maven2/org/apache/tomcat/tomcat/7.0.82/tomcat-7.0.82.zip
 # last status: ok
 
 mvn integration-test -Dcargo.maven.containerId=tomcat8x    -Dcargo.maven.containerUrl=http://repo1.maven.org/maven2/org/apache/tomcat/tomcat/8.0.47/tomcat-8.0.47.zip
